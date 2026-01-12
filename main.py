@@ -6,8 +6,8 @@ con el fin de construir una base escalable para futuras versiones y
 prácticas de control de versiones con Git.
 
 """
-CLAVE_CORRECTA = "Ingreso123"
-NOMBRE_CORRECTO = "AdmIngre123"
+clave_correcta = "Ingreso123"
+nombre_correcto = "AdmIngre123"
 
 usuario_ingresado = False
 intentos = 0
@@ -16,7 +16,7 @@ while intentos < 3:
     usuario = input("Ingrese el nombre del usuario: ")
     clave   = input("Ingrese la clave: ")
 
-    if usuario == NOMBRE_CORRECTO and clave == CLAVE_CORRECTA:
+    if usuario == nombre_correcto and clave == clave_correcta:
         usuario_ingresado = True
         break
     else:
