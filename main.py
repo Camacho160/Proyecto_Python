@@ -12,20 +12,28 @@ nombre_correcto = "AdmIngre123"
 usuario_ingresado = False
 intentos = 0
 
+#Se crea la función antes de utilizarla
+def validar_usuario(usuario, clave):
+    if usuario == nombre_correcto and clave == clave_correcta:
+        return True
+    else:
+        return False
+
 while intentos < 3:
     usuario = input("Ingrese el nombre del usuario: ")
     clave   = input("Ingrese la clave: ")
 
-    if usuario == nombre_correcto and clave == clave_correcta:
-        usuario_ingresado = True
+#Invoca la funcion
+    if validar_usuario(usuario, clave):
+        print("Bienvenido al sistema...")
         break
-    else:
-        intentos += 1
-        if intentos < 2:
+    else:        
+        if intentos < 2:                        
             print("Error, intentalo nuevamente")
+    intentos += 1
+                        
 
 
-if usuario_ingresado:
-    print("Bienvenido al sistema...")
-else:
+if intentos == 3:
     print("Intentos máximos permitidos. Usuario Bloqueado")    
+
